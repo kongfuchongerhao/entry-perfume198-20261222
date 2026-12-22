@@ -1,15 +1,6 @@
-"""Kitchen Perfumery: an inspired-by J'adore recipe.
-
-All eighteen named notes appear in their published layers, but the
-proportions are an original kitchen blend: jasmine and lily-of-the-
-valley carry the heart, pear with mandarin and bergamot gives the
-golden opening its lift, and a small musk-vanilla base keeps the
-flowers soft instead of soapy. Thirty-eight drops of fragrance oil
-in eight millilitres of perfumer's alcohol makes roughly a twenty
-percent spray in one small bottle a beginner can finish, label,
-macerate and patch-test at a kitchen table, no special equipment
-and no kitchen extracts that would spoil or stain.
-"""
+"""Kitchen Perfumery: inspired-by J'adore. All 18 named notes in
+their layers; jasmine-lily heart, pear-citrus top, soft musk-
+vanilla base. 38 drops in 8 ml alcohol, one 10 ml spray."""
 
 import os
 from pathlib import Path
